@@ -21,8 +21,8 @@ My research focuses on computer vision, particularly in the field of depth perce
   <div class="pub-text">
     <strong>3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction</strong><br>
     <strong>Janghyun Kim</strong>, Minseong Kweon, Ukcheol Shin, and Jinsun Park<br>
-    <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</em><br>
-    <a href="https://janghyun41.github.io/3D-GIFs/">[Project Page]</a>
+    <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</em> (Acceptance rate: 13.2%)<br>
+    <a href="#">[Paper]</a> <a href="https://janghyun41.github.io/3D-GIFs/">[Project Page]</a>
   </div>
 </div>
 
@@ -77,6 +77,18 @@ My research focuses on computer vision, particularly in the field of depth perce
 
 
 ## Under Review
+
+<div class="pub-entry">
+  <img src="/images/EVER.png" class="pub-img">
+
+  <div class="pub-text">
+    <strong>A Unified Framework for EEG-Video Emotion Recognition with Brain Anatomy and Temporal Priors</strong><br>
+    <strong>Janghyun Kim</strong><sup>*</sup>, Seongro Yoon<sup>*†</sup>, Mingyun Jeong, Temo Saghinadze, Aowen Shi, Donghyeon Cho, François Brémond, and Jinsun Park<sup>†</sup><br>
+    <em>arXiv, 2026</em> (<sup>*</sup> Equal contribution, <sup>†</sup> Corresponding author)<br>
+    <a href="https://arxiv.org/abs/2611.38605">[Paper]</a>
+  </div>
+</div>
+
 
 <div class="pub-entry">
   <img src="/images/2025_CoPS.gif" class="pub-img">
