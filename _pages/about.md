@@ -21,8 +21,33 @@ My research focuses on computer vision, particularly in the field of depth perce
   <div class="pub-text">
     <strong>3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction</strong><br>
     <strong>Janghyun Kim</strong>, Minseong Kweon, Ukcheol Shin, and Jinsun Park<br>
-    <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</em> (Acceptance rate: 13.2%)<br>
+    <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</em><br>
+    (Acceptance rate: 13.2%)<br>
     <a href="#">[Paper]</a> <a href="https://janghyun41.github.io/3D-GIFs/">[Project Page]</a>
+  </div>
+</div>
+
+
+<div class="pub-entry">
+  <img src="/images/2026_EG_DualCodebook.png" class="pub-img">
+
+  <div class="pub-text">
+    <strong>Token-Based Dual-Codebook Learning for Robust 3D Pose Lifting</strong><br>
+    Minsu Jeon, <strong>Janghyun Kim</strong>, and Jinsun Park<br>
+    <em>Eurographics (Short Paper), 2026</em><br>
+    <a href="https://diglib.eg.org/bitstreams/b7ffb31e-bdbc-42fa-a3ae-30c2d68bb779/download">[Paper]</a> <a href="https://minsuuuj.github.io/DuoTokenPose-Page/">[Project Page]</a>
+  </div>
+</div>
+
+
+<div class="pub-entry">
+  <img src="/images/2026_NEUCOM_ATAdapter.png" class="pub-img">
+
+  <div class="pub-text">
+    <strong>AT-adapter: Leveraging Attribute Knowledge of CLIP for Few-shot Classification</strong><br>
+    Yonghyeon Jo, <strong>Janghyun Kim</strong>, Chanill Park, Seonghoon Choi, Jin-Woo Lee, and Jinsun Park<br>
+    <em>Neurocomputing, 2026</em><br>
+    <a href="https://doi.org/10.1016/j.neucom.2026.132627">[Paper]</a>
   </div>
 </div>
 
@@ -101,17 +126,6 @@ My research focuses on computer vision, particularly in the field of depth perce
   </div>
 </div>
 
-
-<div class="pub-entry">
-  <img src="/images/MrGS.png" class="pub-img">
-
-  <div class="pub-text">
-    <strong>MrGS: Multi-modal Radiance Fields with 3D Gaussian Splatting for RGB-Thermal Novel View Synthesis</strong><br>
-    Minseong Kweon<sup>†</sup>, <strong>Janghyun Kim</strong><sup>†</sup>, Ukcheol Shin, and Jinsun Park<br>
-    <em>arXiv, 2025</em> (<sup>†</sup> Equal contribution)<br>
-    <a href="https://arxiv.org/abs/2511.22997">[Paper]</a>
-  </div>
-</div>
 
 
 # Awards
