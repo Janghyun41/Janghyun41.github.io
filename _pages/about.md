@@ -16,6 +16,18 @@ My research focuses on computer vision, particularly in the field of depth perce
 ---
 
 <div class="pub-entry">
+  <img src="/images/3D-GIFs.gif" class="pub-img">
+
+  <div class="pub-text">
+    <strong>3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction</strong><br>
+    <strong>Janghyun Kim</strong>, Minseong Kweon, Ukcheol Shin, and Jinsun Park<br>
+    <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</em><br>
+    <a href="https://janghyun41.github.io/3D-GIFs/">[Project Page]</a>
+  </div>
+</div>
+
+
+<div class="pub-entry">
   <img src="/images/CAR-Stereo_compress.gif" class="pub-img">
 
   <div class="pub-text">
