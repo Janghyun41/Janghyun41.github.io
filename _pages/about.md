@@ -121,7 +121,7 @@ My research focuses on computer vision, particularly in the field of depth perce
   <div class="pub-text">
     <strong>All-day Depth Completion via Thermal-LiDAR Fusion</strong><br>
     <strong>Janghyun Kim</strong>, Minseong Kweon, Jinsun Park*, and Ukcheol Shin*<br>
-    <em>arXiv, 2025</em> (* Corresponding author)<br>
+    <em>arXiv, 2025</em> (* Corresponding authors)<br>
     <a href="https://arxiv.org/abs/2504.02356">[Paper]</a>
   </div>
 </div>
