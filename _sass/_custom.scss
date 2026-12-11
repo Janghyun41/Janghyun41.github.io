@@ -39,12 +39,13 @@
 }
 
 .pub-entry {
-  overflow: hidden;
+  display: flex;
+  align-items: center;   /* 그림과 글의 세로 중앙을 맞춤 */
   margin-bottom: 2em;
 }
 
 .pub-img {
-  float: left;
+  flex-shrink: 0;
   width: 220px !important;
   height: 160px !important;
   max-width: 220px !important;
@@ -57,8 +58,22 @@
 
 
 .pub-text {
-  overflow: hidden;   // 글이 이미지 옆으로 붙게 함
+  flex: 1;
+  min-width: 0;
   font-size: 0.96em;
+}
+
+/* 좁은 화면에서는 그림 아래에 글을 배치 */
+@media (max-width: 600px) {
+  .pub-entry {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pub-img {
+    margin-right: 0;
+    margin-bottom: 8px;
+  }
 }
 
 .about-text a {
