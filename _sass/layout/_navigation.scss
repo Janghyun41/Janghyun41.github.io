@@ -25,7 +25,7 @@
   }
 
   @include breakpoint($x-large) {
-    max-width: $max-width;
+    max-width: $x-large;
   }
 
   ol {

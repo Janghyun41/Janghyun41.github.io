@@ -39,13 +39,12 @@
 }
 
 .pub-entry {
-  display: flex;
-  align-items: center;   /* 그림과 글의 세로 중앙을 맞춤 */
+  overflow: hidden;
   margin-bottom: 2em;
 }
 
 .pub-img {
-  flex-shrink: 0;
+  float: left;
   width: 220px !important;
   height: 160px !important;
   max-width: 220px !important;
@@ -58,8 +57,7 @@
 
 
 .pub-text {
-  flex: 1;
-  min-width: 0;
+  overflow: hidden;   // 글이 이미지 옆으로 붙게 함
   font-size: 0.96em;
 }
 
