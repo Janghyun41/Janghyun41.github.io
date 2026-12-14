@@ -24,7 +24,7 @@ My research focuses on computer vision, particularly in the field of depth perce
     <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</em><br>
     (Acceptance rate: 13.2%)<br>
     (* Corresponding authors)<br>
-    <a href="https://janghyun41.github.io/3D-GIFs/">[Paper]</a> <a href="https://janghyun41.github.io/3D-GIFs/">[Project Page]</a>
+    <a href="https://arxiv.org/abs/2612.18033">[Paper]</a> <a href="https://janghyun41.github.io/3D-GIFs/">[Project Page]</a>
   </div>
 </div>
 
